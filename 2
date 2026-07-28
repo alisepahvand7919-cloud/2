@@ -1,0 +1,16 @@
+#include <iostream>
+#include <cmath>
+using namespace std;
+
+void verifyCos2x() {
+    double x = 0.5;
+    double left = cos(2 * x);
+    double right = 2 * pow(cos(x), 2) - 1;
+    cout << "Left side: " << left << endl;
+    cout << "Right side: " << right << endl;
+}
+
+int main() {
+    verifyCos2x();
+    return 0;
+}
